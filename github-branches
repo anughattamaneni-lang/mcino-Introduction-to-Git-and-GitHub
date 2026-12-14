@@ -1,0 +1,7 @@
+Command:
+git branch -vv
+
+Terminal output:
+  bug-fix-revert da07b9d [origin/bug-fix-revert] Revert "Fix typo in README footer"
+  bug-fix-typo   4b798ab [origin/bug-fix-typo] Fix typo in README footer
+* main           b9c3660 [origin/main] Add pull request verification output
