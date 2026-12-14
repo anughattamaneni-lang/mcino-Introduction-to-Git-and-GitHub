@@ -1,0 +1,8 @@
+Command:
+curl.exe -s "https://api.github.com/repos/ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub/pulls/14528"
+
+Command:
+$pr.head.repo.clone_url
+
+Terminal output:
+https://github.com/anughattamaneni-lang/mcino-Introduction-to-Git-and-GitHub.git
